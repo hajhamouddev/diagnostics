@@ -1,44 +1,35 @@
-<div align="center">
-
 # Diagnostics
 
-**An evidence-first triage workbench for AI coding agents**
+A small workspace that makes an AI coding agent prove the cause of a bug before it edits any code.
 
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
-![Agents](https://img.shields.io/badge/works_with-Claude_Code%20%7C%20Gemini_CLI%20%7C%20Codex-555)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-</div>
+## Why
 
-## What it is
+Coding agents often patch the symptom. Here the agent has to sort the problem, compare possible causes, show the evidence, then make the smallest fix and prove it.
 
-A drop-in workspace that turns any AI coding agent into a strict diagnostic engineer.
-Put a broken app, a stack trace or a screenshot in `inbox/`. The agent sorts it into the right branch and must prove the root cause before it edits any code.
-
-## Triage routing
-
-| Branch | Triggers | Approach |
-|--------|----------|----------|
-| **Design / Layout** | broken alignment, horizontal scroll, contrast failures, responsive bugs | 8px grid, 60-30-10 color balance, WCAG AA, CSS logical properties |
-| **Logic / Runtime** | tracebacks, crashes, freezes, build failures, platform-specific bugs | bottom-up root-cause trace to the exact file, line and condition |
-
-## Verification rules
-
-1. **Evidence first.** No fix without logs, terminal output or code context.
-2. **Hypothesis elimination.** List 2–3 candidate causes, define the check that separates them, then confirm the guilty line.
-3. **Minimal surgical edit.** Before/after diffs of changed lines only.
-4. **Reproducible proof.** Every fix ships with the exact command that shows it works.
-
-## Usage
+## Use
 
 ```bash
 git clone https://github.com/hajhamouddev/diagnostics
 cd diagnostics
-# drop logs / code into inbox/, then start your agent here
-claude      # or: gemini, codex
 ```
 
-The triage protocol lives in [`AGENTS.md`](AGENTS.md); Gemini CLI also reads the working agreement in [`GEMINI.md`](GEMINI.md).
+1. Put logs, a stack trace, a screenshot or the broken code in `inbox/`.
+2. Start your agent in this folder. Agents that read `AGENTS.md` pick up the protocol by themselves; with any other, ask it to read the file first.
+3. Ask it to diagnose what is in `inbox/`.
 
-## License
+You get back the cause, the proof, a before-and-after fix and the command that checks it.
 
-[MIT](LICENSE) © 2026 [hajhamouddev](https://github.com/hajhamouddev)
+## The rules
+
+1. **Evidence first:** no fix without logs, output or code.
+2. **Compare causes:** two or three candidates, and a check that tells them apart.
+3. **Smallest edit:** only the lines that need to change.
+4. **Repeatable check:** every fix comes with the command that proves it.
+
+The full protocol is in [AGENTS.md](AGENTS.md).
+
+## Licence
+
+[MIT](LICENSE) © 2026 Ahmad Haj Hamoud
