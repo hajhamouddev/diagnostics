@@ -21,6 +21,8 @@ cd diagnostics
 
 You get back the cause, the proof, a before-and-after fix and the command that checks it.
 
+A worked example, from the error to the proven fix: [examples/csv-keyerror](examples/csv-keyerror).
+
 ## The rules
 
 1. **Evidence first:** no fix without logs, output or code.
