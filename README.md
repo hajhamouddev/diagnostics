@@ -2,6 +2,7 @@
 
 A small workspace that makes an AI coding agent prove the cause of a bug before it edits any code.
 
+[![Checks](https://github.com/hajhamouddev/diagnostics/actions/workflows/checks.yml/badge.svg)](https://github.com/hajhamouddev/diagnostics/actions/workflows/checks.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 ## Why

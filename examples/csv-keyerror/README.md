@@ -1,6 +1,6 @@
 # Example: a column that is there and "missing"
 
-`total.py` adds up the `price` column of `orders.csv`. The column is in the file, yet the script says it isn't. All output below is real, run it yourself.
+`total.py` adds up the `price` column of `orders.csv`. The column is in the file, yet the script says it isn't. All output below is real: run it yourself, or run `./check.sh` to compare it all at once.
 
 ```console
 $ python3 total.py orders.csv
