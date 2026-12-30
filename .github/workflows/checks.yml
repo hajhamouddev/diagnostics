@@ -16,5 +16,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: The worked example still behaves as written
-        run: bash examples/csv-keyerror/check.sh
+      - name: Shell scripts
+        run: git ls-files '*.sh' | xargs shellcheck -S error
+      - name: Worked examples still behave as written
+        run: |
+          for check in examples/*/check.sh; do
+            echo "== $check =="
+            bash "$check"
+          done
