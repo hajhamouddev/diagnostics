@@ -22,7 +22,9 @@ cd diagnostics
 
 You get back the cause, the proof, a before-and-after fix and the command that checks it.
 
-A worked example, from the error to the proven fix: [examples/csv-keyerror](examples/csv-keyerror).
+Worked examples, from the error to the proven fix:
+- [examples/csv-keyerror](examples/csv-keyerror) — a CSV column that is there and "missing" (UTF-8 BOM)
+- [examples/silent-pipe-failure](examples/silent-pipe-failure) — a backup script that exits `0` when the export fails (`pipefail`)
 
 ## The rules
 
