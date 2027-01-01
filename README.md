@@ -25,6 +25,7 @@ You get back the cause, the proof, a before-and-after fix and the command that c
 Worked examples, from the error to the proven fix:
 - [examples/csv-keyerror](examples/csv-keyerror) — a CSV column that is there and "missing" (UTF-8 BOM)
 - [examples/silent-pipe-failure](examples/silent-pipe-failure) — a backup script that exits `0` when the export fails (`pipefail`)
+- [examples/sqlite-fk-ignored](examples/sqlite-fk-ignored) — `ON DELETE CASCADE` that leaves orphan rows (`PRAGMA foreign_keys`)
 
 ## The rules
 
